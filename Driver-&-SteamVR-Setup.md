@@ -6,11 +6,13 @@ After, open the fngrs project in Visual Studio. Right click on the `fngrs` proje
 
 Click on `Linker`. In `Additional Library Dependencies`, add the location of the OpenVR repo `lib\win64` folder.
 
+In `Configuration Properties->Advanced` set `Character Set` to `Use Multi-Byte Character Set`
+
 You should now be able to build the dll required for OpenVR. Press `Ctrl+Shift+B` to build the project.
 
-If all went well, there should be no errors and `1 succeded` should show in the console window.
+If all went well, there should be no errors and `1 succeeded` should show in the console window.
 
-Navigate to the `fngrs_driver` directory, `x64`->`Debug`. You should see a `driver_fngrs.dll` in the files created there. Copy it to `fngrs_driver/fngrs/bin/win64/`, where there should already be a placeholder file. Delete the placeholder file, and paste the built dll there.
+Navigate to the `fngrs_driver` directory, `x64/Debug`. You should see a `driver_fngrs.dll` in the files created there. Copy it to `fngrs_driver/fngrs/bin/win64/`, where there should already be a placeholder file. Delete the placeholder file, and paste the built dll there.
 
 Go back to the `fngrs_driver` folder, and copy the `fngrs` folder (where you just came from). Navigate to your Steam directory (typically: `C:\Program Files(x86)\Steam`), then `\steamapps\common\SteamVR\drivers`. Paste the `fngrs` directory here.
 
