@@ -15,4 +15,5 @@ Right click on the part and select `mirror`
 Then, begin printing.
 
 This is how I arranged my part for printing:
+
 ![Model Orientation](https://raw.githubusercontent.com/danwillm/Fngrs/main/docs/printing/orientation.png)
