@@ -17,3 +17,9 @@ Navigate to the `fngrs_driver` directory, `x64/Debug`. You should see a `driver_
 Go back to the `fngrs_driver` folder, and copy the `fngrs` folder (where you just came from). Navigate to your Steam directory (typically: `C:\Program Files(x86)\Steam`), then `\steamapps\common\SteamVR\drivers`. Paste the `fngrs` directory here.
 
 You should now be able to start SteamVR like you normally would, and the icons for fngrs should show up to the left side of the SteamVR window.
+
+# Configuration
+
+Configuration options can be found in `settings/default.vrsettings`. For setting the com ports, replace the values found in `right_arduino_port` and `left_arduino_port` with the respective com ports.
+
+The offsets for the controller are currently set to the offsets you would expect to find on an oculus touch controller (with the controller clamp over the grip button), but further adjustment can take place here.
